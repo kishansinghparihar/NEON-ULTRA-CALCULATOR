@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kishansinghparihar.github.io/NEON-ULTRA-CALCULATOR/sitemap.xml
