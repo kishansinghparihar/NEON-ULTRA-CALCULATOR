@@ -1,0 +1,8 @@
+{
+  "appId": "com.kishansingh.neonxultra",
+  "appName": "NEON X ULTRA",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
