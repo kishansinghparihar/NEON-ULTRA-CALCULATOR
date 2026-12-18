@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "NEON X ULTRA — Kishan Singh",
+  "short_name": "NEON X ULTRA",
+  "description": "A futuristic neon calculator with scientific functions and piano-style button sounds.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#080816",
+  "theme_color": "#080816",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
